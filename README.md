@@ -24,7 +24,7 @@ I am a BCA student interested in Cybersecurity, currently developing my technica
 
 I am using TryHackMe to develop my practical cybersecurity knowledge through guided learning paths and hands-on security labs.
 
-🔗 **[Visit My TryHackMe Profile](tryhackme.com/p/ubakraniya664)**
+🔗 **[Visit My TryHackMe Profile](https://tryhackme.com/p/ubakraniya664)**
 
 ### Introduction to Cyber Security
 - [x] Offensive Security Intro
