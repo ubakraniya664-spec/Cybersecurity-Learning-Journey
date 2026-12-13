@@ -60,4 +60,4 @@ Computer Fundamentals – Inside a Computer System.
 
 ## Evidence
 
-See [TryHackMe Progress Screenshot](../Screenshots/image.png).
+![TryHackMe Progress Screenshot](../Screenshots/image.png).
