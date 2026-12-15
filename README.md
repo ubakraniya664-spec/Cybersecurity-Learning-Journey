@@ -45,7 +45,8 @@ I am a final-year BCA student building a foundation in cybersecurity through str
 
 | Day | Date | Platform | Focus Area | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| Day 01 | 13 Dec 2026 | TryHackMe | Cybersecurity Fundamentals | [Day-01-Cybersecurity-Fundamentals.md](Learning-Logs/Day-01-Cybersecurity-Fundamentals.md) |
+| Day 01 | 13 Dec 2026 | TryHackMe | Introduction to Cyber Security | [Day-1.md](Learning-Logs/TryHackMe%20Logs/Day-1.md) |
+| Day 02 | 15 Dec 2026 | TryHackMe | Linux Fundamentals Part 1 | [Day-2.md](Learning-Logs/TryHackMe%20Logs/Day-2.md) |
 
 ---
 
