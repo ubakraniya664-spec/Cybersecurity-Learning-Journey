@@ -1,30 +1,34 @@
-# My Cybersecurity Learning Journey
+# Cybersecurity Learning Journey
 
 ## About Me
-I am a BCA student interested in Cybersecurity, currently developing my technical knowledge through structured learning and practical exercises.
+I am a final-year BCA student building a foundation in cybersecurity through structured coursework, hands-on labs, and daily documentation. This repository tracks my actual progress, command-line practice, and notes as I learn from the ground up.
 
-## My Learning Goals
-- Understand networking
-- Learn Linux
-- Learn Python for Cybersecurity
-- Understand information security
-- Build practical cybersecurity projects
+---
 
-## Topics Covered
-- [x] Cybersecurity Fundamentals
-- [x] CIA Triad
-- [ ] Computer Fundamentals
-- [ ] Networking Basics
+## Learning Roadmap
+- [x] Cybersecurity Fundamentals & CIA Triad
+- [ ] Computer & Operating System Fundamentals
 - [ ] Linux Fundamentals
+- [ ] Networking Basics
 - [ ] Python for Cybersecurity
+- [ ] Web Security & Practical Projects
 
-## TryHackMe Learning Progress
+---
 
-### TryHackMe Profile
+## Track 1: Core Curriculum (Cisco Networking Academy)
+**Course:** Introduction to Cybersecurity (v3.0)
 
-I am using TryHackMe to develop my practical cybersecurity knowledge through guided learning paths and hands-on security labs.
+- [ ] Module 1: Introduction to Cybersecurity
+- [ ] Module 2: Attacks, Concepts and Techniques
+- [ ] Module 3: Protecting your Data and Privacy
+- [ ] Module 4: Protecting the Organization
+- [ ] Module 5: Will Your Future Be in Cybersecurity?
+- [ ] Course Final Exam
 
-🔗 **[Visit My TryHackMe Profile](https://tryhackme.com/p/ubakraniya664)**
+---
+
+## Track 2: Hands-On Practice (TryHackMe)
+**Profile:** [tryhackme.com/p/ubakraniya664](https://tryhackme.com/p/ubakraniya664)
 
 ### Introduction to Cyber Security
 - [x] Offensive Security Intro
@@ -32,12 +36,21 @@ I am using TryHackMe to develop my practical cybersecurity knowledge through gui
 - [x] Careers in Cyber
 - [x] Topic Transition Recap
 
-## Learning Logs
+### Linux Fundamentals
+- [x] Linux Fundamentals Part 1
 
-- [Day 01 – Cybersecurity Fundamentals](Learning-Logs/Day-01-Cybersecurity-Fundamentals.md)
+---
+
+## Daily Learning Logs
+
+| Day | Date | Platform | Focus Area | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| Day 01 | 13 Dec 2026 | TryHackMe | Cybersecurity Fundamentals | [Day-01-Cybersecurity-Fundamentals.md](Learning-Logs/Day-01-Cybersecurity-Fundamentals.md) |
+
+---
 
 ## Projects
-Coming soon!
+*No completed projects yet. Beginner security projects will be added here once built and tested.*
 
-## Certifications and Courses
-Coming soon!
+## Certifications
+*No completed certifications yet. Verified course completions will be listed here.*
