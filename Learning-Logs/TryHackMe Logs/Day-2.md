@@ -21,16 +21,16 @@
 
 ## Practical Evidence
 ### Log Analysis (`grep` on `access.log`)
-![Flag read from access.log using grep](../../Screenshots/Day-2/d2.1.PNG)
+![Flag read from access.log using grep](../../Screenshots/d2.1.PNG)
 
 ### Targeted File Search (`find` and `grep`)
-![Password located with find and grep](../../Screenshots/Day-2/d2.2.PNG)
+![Password located with find and grep](../../Screenshots/d2.2.PNG)
 
 ### Areas for Improvement
-![Improvement feedback on cd syntax](../../Screenshots/Day-2/d2.3.PNG)
+![Improvement feedback on cd syntax](../../Screenshots/d2.3.PNG)
 
 ### Action Points
-![Action point on combining find and grep](../../Screenshots/Day-2/d2.4.PNG)
+![Action point on combining find and grep](../../Screenshots/d2.4.PNG)
 
 ## Challenges & Mistakes
 - Typed `cd..` without a space instead of `cd ..`.
