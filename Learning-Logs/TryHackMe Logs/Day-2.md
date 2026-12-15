@@ -20,14 +20,17 @@
 | `grep` | Filter lines matching a keyword | Searched for `password123` inside the target directory and extracted lines containing `THM` from `access.log` |
 
 ## Practical Evidence
-### Targeted File Search (`find` and `grep`)
-![Targeted file search using find and grep](../Screenshots/Day-02/thm-linux-part1-win-find-grep.png)
+### Log Analysis (`grep` on `access.log`)
+![Flag read from access.log using grep](../../Screenshots/Day-02/d2.1.PNG)
 
-### Basic Log Analysis (`cat` and `grep`)
-![Log analysis using cat and grep](../Screenshots/Day-02/thm-linux-part1-win-log-analysis.png)
+### Targeted File Search (`find` and `grep`)
+![Password located with find and grep](../../Screenshots/Day-02/d2.2.PNG)
 
 ### Areas for Improvement
-![Command syntax typos in debrief](../Screenshots/Day-02/thm-linux-part1-improvement-typos.png)
+![Improvement feedback on cd syntax](../../Screenshots/Day-02/d2.3.PNG)
+
+### Action Points
+![Action point on combining find and grep](../../Screenshots/Day-02/d2.4.PNG)
 
 ## Challenges & Mistakes
 - Typed `cd..` without a space instead of `cd ..`.
