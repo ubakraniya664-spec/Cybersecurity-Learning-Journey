@@ -39,15 +39,19 @@ I am a final-year BCA student building a foundation in cybersecurity through str
 ### Linux Fundamentals
 - [x] Linux Fundamentals Part 1
 
+### Introductory Rooms
+- [x] Intro to Logs
+
 ---
 
 ## Daily Learning Logs
 
-| Date | Platform | Focus Area | Notes |
-| :--- | :--- | :--- | :--- |
-| 13 Dec 2026 | TryHackMe | Introduction to Cyber Security | [Day-1.md](Learning-Logs/TryHackMe%20Logs/Day-1.md) |
-| 15 Dec 2026 | TryHackMe | Linux Fundamentals Part 1 | [Day-2.md](Learning-Logs/TryHackMe%20Logs/Day-2.md) |
-| 16 Dec 2026 | Cisco NetAcad | Introduction to Cybersecurity - Module 1 | [Day-1.md](Learning-Logs/Cisco%20Networking%20Academy%20Logs/Day-1.md) |
+| Entry | Date | Platform | Focus Area | Log File |
+| :--- | :--- | :--- | :--- | :--- |
+| 01 | 13 Dec 2026 | TryHackMe | Introduction to Cyber Security | [Day-1.md](Learning-Logs/TryHackMe%20Logs/Day-1.md) |
+| 02 | 15 Dec 2026 | TryHackMe | Linux Fundamentals Part 1 | [Day-2.md](Learning-Logs/TryHackMe%20Logs/Day-2.md) |
+| 03 | 16 Dec 2026 | Cisco NetAcad | Introduction to Cybersecurity - Module 1 | [Day-1.md](Learning-Logs/Cisco%20Networking%20Academy%20Logs/Day-1.md) |
+| 04 | 16 Dec 2026 | TryHackMe | Intro to Logs | [Day-3.md](Learning-Logs/TryHackMe%20Logs/Day-3.md) |
 
 ---
 
