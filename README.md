@@ -18,7 +18,7 @@ I am a final-year BCA student building a foundation in cybersecurity through str
 ## Track 1: Core Curriculum (Cisco Networking Academy)
 **Course:** Introduction to Cybersecurity (v3.0)
 
-- [ ] Module 1: Introduction to Cybersecurity
+- [x] Module 1: Introduction to Cybersecurity
 - [ ] Module 2: Attacks, Concepts and Techniques
 - [ ] Module 3: Protecting your Data and Privacy
 - [ ] Module 4: Protecting the Organization
@@ -43,10 +43,11 @@ I am a final-year BCA student building a foundation in cybersecurity through str
 
 ## Daily Learning Logs
 
-| Day | Date | Platform | Focus Area | Notes |
-| :--- | :--- | :--- | :--- | :--- |
-| Day 01 | 13 Dec 2026 | TryHackMe | Introduction to Cyber Security | [Day-1.md](Learning-Logs/TryHackMe%20Logs/Day-1.md) |
-| Day 02 | 15 Dec 2026 | TryHackMe | Linux Fundamentals Part 1 | [Day-2.md](Learning-Logs/TryHackMe%20Logs/Day-2.md) |
+| Date | Platform | Focus Area | Notes |
+| :--- | :--- | :--- | :--- |
+| 13 Dec 2026 | TryHackMe | Introduction to Cyber Security | [Day-1.md](Learning-Logs/TryHackMe%20Logs/Day-1.md) |
+| 15 Dec 2026 | TryHackMe | Linux Fundamentals Part 1 | [Day-2.md](Learning-Logs/TryHackMe%20Logs/Day-2.md) |
+| 16 Dec 2026 | Cisco NetAcad | Introduction to Cybersecurity - Module 1 | [Day-1.md](Learning-Logs/Cisco%20Networking%20Academy%20Logs/Day-1.md) |
 
 ---
 
