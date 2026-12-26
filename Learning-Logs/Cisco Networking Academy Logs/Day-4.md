@@ -121,7 +121,7 @@ Enterprise defense stacks tie together multiple tool categories:
 - Practice connecting **NetFlow metadata** vs. **full packet captures** (Wireshark) when thinking about troubleshooting and investigations.
 
 ## Evidence
-![Module 4 Completion and Quiz Result - 88%](../../Screenshots/Cisco-Day-04/C4.4.PNG)
+![Module 4 Completion and Quiz Result - 88%](../../Screenshots/C4.4.PNG)
 
 ## Next Step
 - Complete **Module 5: Will Your Future Be in Cybersecurity?**, the **End of Course Survey**, and the **Course Final Exam** to finish Track 1 on Cisco Networking Academy, then move straight into Week 2 (**Windows Fundamentals 1–3** on TryHackMe).
